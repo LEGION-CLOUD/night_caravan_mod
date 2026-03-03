@@ -1,0 +1,9 @@
+{
+  "id": "violet_smoke_template",
+  "type": "particle",
+  "name": "Violet Smoke",
+  "color": "#9966FF",
+  "opacity": 0.6,
+  "lifetime": 3,
+  "radius": 2
+}

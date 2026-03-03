@@ -1,0 +1,11 @@
+{
+  "name": "night_caravan_mod",
+  "version": "0.1.0",
+  "description": "Hytale-style Night Caravan mod simulation",
+  "main": "simulation.js",
+  "scripts": {
+    "start": "node simulation.js"
+  },
+  "author": "",
+  "license": "MIT"
+}

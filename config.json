@@ -1,0 +1,19 @@
+{
+  "simulation": {
+    "tickRate": 2,
+    "nightDuration": 12,
+    "dayDuration": 12
+  },
+  "probabilities": {
+    "NORMAL": 60,
+    "RARE": 25,
+    "CURSED": 10,
+    "WHISPER": 5
+  },
+  "merchant": {
+    "spawnRangeMin": 3,
+    "spawnRangeMax": 6,
+    "detectionRadius": 6,
+    "moveSpeed": 1.5
+  }
+}
